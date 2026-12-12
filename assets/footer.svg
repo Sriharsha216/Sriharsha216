@@ -1,0 +1,92 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="230"
+     viewBox="0 0 1200 230">
+
+  <title>Learn. Build. Innovate.</title>
+
+  <defs>
+
+    <linearGradient id="background">
+      <stop offset="0%" stop-color="#F6D5B5"/>
+      <stop offset="50%" stop-color="#FCFCFA"/>
+      <stop offset="100%" stop-color="#D3E8D8"/>
+    </linearGradient>
+
+    <clipPath id="boundary">
+      <rect width="1200" height="230" rx="12"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#boundary)">
+
+    <rect width="1200" height="230"
+          fill="url(#background)"/>
+
+    <!-- Smooth green wave -->
+
+    <path fill="#91BDA0" opacity="0.18"
+          d="M0 190 Q300 120 600 190 T1200 190 V230 H0Z">
+
+      <animate attributeName="d"
+               dur="12s"
+               repeatCount="indefinite"
+               values="
+               M0 190 Q300 120 600 190 T1200 190 V230 H0Z;
+               M0 170 Q300 230 600 170 T1200 170 V230 H0Z;
+               M0 190 Q300 120 600 190 T1200 190 V230 H0Z"/>
+
+    </path>
+
+    <!-- Smooth saffron wave -->
+
+    <path fill="#E7B17E" opacity="0.22"
+          d="M0 210 Q300 250 600 180 T1200 210 V230 H0Z">
+
+      <animate attributeName="d"
+               dur="15s"
+               repeatCount="indefinite"
+               values="
+               M0 210 Q300 250 600 180 T1200 210 V230 H0Z;
+               M0 190 Q300 140 600 210 T1200 190 V230 H0Z;
+               M0 210 Q300 250 600 180 T1200 210 V230 H0Z"/>
+
+    </path>
+
+    <!-- Footer typography -->
+
+    <g text-anchor="middle"
+       font-family="Arial, Helvetica, sans-serif">
+
+      <text x="600" y="55"
+            font-size="13"
+            letter-spacing="5"
+            fill="#65736E">
+        CONTINUOUSLY EVOLVING
+      </text>
+
+      <text x="600" y="110"
+            font-size="36"
+            font-weight="600"
+            fill="#426355">
+        Learn. Build. Innovate.
+      </text>
+
+      <text x="600" y="150"
+            font-size="17"
+            fill="#65736E">
+        Turning curiosity into meaningful technology.
+      </text>
+
+    </g>
+
+  </g>
+
+  <rect x="0.5" y="0.5"
+        width="1199" height="229"
+        rx="12"
+        fill="none"
+        stroke="#E4E7DE"/>
+
+</svg>
