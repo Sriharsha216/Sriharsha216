@@ -1,0 +1,84 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="90"
+     viewBox="0 0 1200 90">
+
+  <title>Featured Projects</title>
+
+  <defs>
+
+    <linearGradient id="background">
+      <stop offset="0%" stop-color="#F6D5B5"/>
+      <stop offset="50%" stop-color="#FCFCFA"/>
+      <stop offset="100%" stop-color="#D3E8D8"/>
+    </linearGradient>
+
+    <linearGradient id="light">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="boundary">
+      <rect width="1200" height="90" rx="10"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#boundary)">
+
+    <rect width="1200" height="90"
+          fill="url(#background)"/>
+
+    <rect x="-300" y="0"
+          width="300" height="90"
+          fill="url(#light)">
+
+      <animate attributeName="x"
+               from="-300"
+               to="1500"
+               dur="12s"
+               repeatCount="indefinite"/>
+
+    </rect>
+
+    <text x="35" y="53"
+          font-family="Arial, sans-serif"
+          font-size="20"
+          fill="#788C80">03</text>
+
+    <line x1="85" y1="27"
+          x2="85" y2="63"
+          stroke="#91AD9A"
+          stroke-width="1"/>
+
+    <text x="115" y="55"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="29"
+          font-weight="600"
+          fill="#426355">Featured Projects</text>
+
+    <line x1="1030" y1="45"
+          x2="1160" y2="45"
+          stroke="#91AD9A"
+          stroke-width="1.5"/>
+
+    <circle cx="1160" cy="45"
+            r="4" fill="#91AD9A">
+
+      <animate attributeName="opacity"
+               values="0.4;1;0.4"
+               dur="5s"
+               repeatCount="indefinite"/>
+
+    </circle>
+
+  </g>
+
+  <rect x="0.5" y="0.5"
+        width="1199" height="89"
+        rx="10"
+        fill="none"
+        stroke="#E4E7DE"/>
+
+</svg>
