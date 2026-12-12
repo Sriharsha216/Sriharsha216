@@ -168,15 +168,7 @@ A voice-based civic technology prototype exploring accessible public service int
 
 <!-- CONTRIBUTION ANIMATION -->
 
-## Contribution Journey
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sriharsha216/Sriharsha216/output/github-snake.svg" width="100%" alt="Animated GitHub contribution graph"/>
-</p>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- CONNECT -->
 
 ## Connect With Me
 
