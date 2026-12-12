@@ -160,9 +160,7 @@ A voice-based civic technology prototype exploring accessible public service int
 
 <br/>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sriharsha216&bg_color=FCFCFA&color=426355&line=83AE91&point=D9A575&area=true&area_color=D3E8D8&hide_border=true" alt="GitHub activity graph"/>
-</p>
+
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
