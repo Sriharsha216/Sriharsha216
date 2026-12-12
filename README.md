@@ -1,141 +1,199 @@
 
-<div align="center">
+<!-- PROFILE BANNER -->
 
-<img src="./assets/banner.svg" width="100%" alt="Sri Harsha Nunna — Developer Profile"/>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Sri Harsha Nunna"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sriharsha216">
+    <img src="https://img.shields.io/badge/GitHub-Explore_Profile-527762?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI_Infrastructure-D9A575?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Learning_%26_Building-83AE91?style=for-the-badge"/>
+</p>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+Intelligent+Systems;Java+%26+JVM+Engineering;Cloud+Computing+%26+AI+Infrastructure;Exploring+Beyond+Conventional+Solutions" alt="Typing animation"/>
+<!-- ABOUT ME -->
 
-</div>
+<img src="./assets/about.svg" width="100%" alt="About Me"/>
 
----
+<br/>
 
-## About Me
+I am a Computer Science and Engineering undergraduate at **NIT Rourkela**, interested in building intelligent, efficient, and scalable software systems.
 
-Computer Science and Engineering undergraduate at **NIT Rourkela**, interested in building intelligent systems and exploring emerging technologies through practical engineering.
+My interests lie at the intersection of artificial intelligence, modern Java, cloud computing, and systems engineering.
 
-My interests span artificial intelligence, modern Java, cloud computing, cybersecurity, and systems engineering.
+- Exploring AI infrastructure and multi-agent architectures.
+- Interested in JVM internals and performance engineering.
+- Building practical prototypes that address real-world challenges.
+- Learning cloud-native development and cybersecurity.
+- Passionate about thoughtful design and meaningful innovation.
 
-I enjoy transforming ideas into experimental prototypes, exploring unconventional approaches, and understanding the engineering behind technology.
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
----
+<!-- TECHNOLOGY STACK -->
 
-## Areas of Interest
+<img src="./assets/technologies.svg" width="100%" alt="Technology Stack"/>
 
-<div align="center">
+<br/>
 
-| Artificial Intelligence | Systems Engineering | Cloud Computing |
-| :---: | :---: | :---: |
-| AI Infrastructure | Java & JVM | Cloud Architecture |
-| Multi-Agent Systems | Runtime Observability | Amazon Bedrock |
-| Intelligent Applications | Performance Engineering | AI Security |
+### Programming Languages
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css&theme=light"/>
+</p>
 
----
+### Frameworks & Development
 
-## Technology Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,fastapi,firebase&theme=light"/>
+</p>
 
-<div align="center">
+### Cloud & Systems — Exploring
 
-### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux&theme=light"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css&theme=dark" alt="Programming languages"/>
+### Developer Tools
 
-### Frameworks & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,maven,vscode,figma&theme=light"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,fastapi,firebase&theme=dark" alt="Frameworks and platforms"/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Development & Design
+<!-- FEATURED PROJECTS -->
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,vscode,figma&theme=dark" alt="Development tools"/>
+<img src="./assets/projects.svg" width="100%" alt="Featured Projects"/>
 
-### Currently Exploring
+<br/>
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux&theme=dark" alt="Technologies being explored"/>
+<a href="https://github.com/Sriharsha216/jvm-debate-engine">
+  <img src="./assets/project-jvm.svg" width="100%" alt="JVM-Aware Adaptive Multi-Agent AI Debate Engine"/>
+</a>
 
-</div>
+An experimental Java-based architecture exploring adaptive multi-agent execution through JVM runtime telemetry.
 
----
+**Key highlights**
 
-## Featured Engineering Projects
+- Runtime-aware orchestration using JMX and JFR.
+- Modern Java concurrency and virtual threads.
+- Adaptive execution strategies.
+- Controlled performance benchmarking.
 
-### JVM-Aware Adaptive Multi-Agent AI Debate Engine
-
-An experimental Java-based AI orchestration framework exploring adaptive execution, JVM runtime intelligence, and resource-aware decision-making.
-
-**Core technologies:** Java 25 · JMX · JFR · Maven · Virtual Threads
-
-<div align="center">
-
-| Latency Reduction | Operation Reduction | Measured Executions |
-| :---: | :---: | :---: |
-| **63.07%** | **60%** | **180** |
-
-*Results from controlled simulation benchmarks against fixed-round execution.*
-
-</div>
+> Benchmark results are based on simulated workloads, not live AI API calls.
 
 [Explore Repository](https://github.com/Sriharsha216/jvm-debate-engine)
 
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Digital Twin Healthcare Platform
 
-A multi-role healthcare interface prototype exploring digital twin visualization, clinical workflows, and healthcare data presentation using simulated data.
+A healthcare UI prototype exploring digital patient representations and role-based clinical workflows.
+
+**Features**
+
+- Doctor dashboard
+- Patient digital twin
+- Laboratory reports
+- Simulated health telemetry
+- Role-based interfaces
+
+**Domain:** Healthcare Technology
+
+**Status:** UI Prototype
+
+</td>
+<td width="50%" valign="top">
 
 ### CivicVoice AI
 
-An experimental civic assistance prototype exploring the application of conversational AI to public service accessibility.
+A voice-based civic technology prototype exploring accessible public service interactions.
 
-[Explore Prototype](https://civicvoice-ai.netlify.app)
+**Focus**
 
----
+- Voice-first interfaces
+- Citizen assistance
+- Accessible interaction design
+- AI-assisted workflows
 
-## Current Exploration
+**Domain:** Civic Technology
 
-```yaml
-Engineering:
-  - Java and JVM Internals
-  - Distributed Systems
-  - Runtime Performance Engineering
+[Explore Live Prototype](https://civicvoice-ai.netlify.app)
 
-Artificial Intelligence:
-  - Multi-Agent Architectures
-  - AI Infrastructure
-  - Amazon Bedrock
+</td>
+</tr>
+</table>
 
-Cybersecurity:
-  - AI Agent Security
-  - Information Flow Control
-  - Cloud Security Architecture
-```
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
----
+<!-- CURRENT EXPLORATION -->
+
+## Currently Exploring
+
+| Domain | Areas of Interest |
+| :--- | :--- |
+| AI Infrastructure | Multi-agent systems, adaptive orchestration |
+| Java Engineering | JVM internals, JFR, JMX, concurrency |
+| Cloud Computing | AWS, Amazon Bedrock, cloud-native systems |
+| Cybersecurity | Secure AI architectures, information flow |
+| Software Engineering | Scalable systems, performance optimization |
+| Product Design | Accessible interfaces, human-centered design |
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<!-- GITHUB STATISTICS -->
 
 ## GitHub Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sriharsha216&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Sriharsha216&theme=github-dark-blue&hide_border=true" width="75%" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## Engineering Philosophy
-
-<div align="center">
-
-**Understand the fundamentals.**  
-**Explore beyond conventional approaches.**  
-**Build with purpose.**
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sriharsha216&show_icons=true&hide_border=true&bg_color=FCFCFA&title_color=426355&text_color=65736E&icon_color=D9A575&rank_icon=github" alt="GitHub statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriharsha216&layout=compact&hide_border=true&bg_color=FCFCFA&title_color=426355&text_color=65736E" alt="Most used languages"/>
+</p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:164e63,100:2563eb&height=100&section=footer" width="100%" alt="Profile footer"/>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sriharsha216&bg_color=FCFCFA&color=426355&line=83AE91&point=D9A575&area=true&area_color=D3E8D8&hide_border=true" alt="GitHub activity graph"/>
+</p>
 
-</div>
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<!-- CONTRIBUTION ANIMATION -->
+
+## Contribution Journey
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Sriharsha216/Sriharsha216/output/github-snake.svg" width="100%" alt="Animated GitHub contribution graph"/>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<!-- CONNECT -->
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Sriharsha216">
+    <img src="https://img.shields.io/badge/GitHub-Sriharsha216-527762?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  Open to learning, collaboration, and meaningful engineering projects.
+</p>
+
+<br/>
+
+<!-- ANIMATED FOOTER -->
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Learn. Build. Innovate."/>
+</p>
