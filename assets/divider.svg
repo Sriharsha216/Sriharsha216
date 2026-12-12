@@ -1,0 +1,69 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="30"
+     viewBox="0 0 1200 30">
+
+  <defs>
+
+    <linearGradient id="softBlend"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+
+      <stop offset="0%"
+            stop-color="#F6D5B5"
+            stop-opacity="0"/>
+
+      <stop offset="25%"
+            stop-color="#E8B88C">
+
+        <animate attributeName="offset"
+                 values="0.20;0.35;0.20"
+                 dur="8s"
+                 repeatCount="indefinite"/>
+
+      </stop>
+
+      <stop offset="50%"
+            stop-color="#F5F5EF"/>
+
+      <stop offset="75%"
+            stop-color="#A3CBB0">
+
+        <animate attributeName="offset"
+                 values="0.80;0.65;0.80"
+                 dur="8s"
+                 repeatCount="indefinite"/>
+
+      </stop>
+
+      <stop offset="100%"
+            stop-color="#D3E8D8"
+            stop-opacity="0"/>
+
+    </linearGradient>
+
+  </defs>
+
+  <!-- Main soft gradient line -->
+
+  <rect x="0" y="13"
+        width="1200" height="3"
+        rx="1.5"
+        fill="url(#softBlend)">
+
+    <animate attributeName="opacity"
+             values="0.65;1;0.65"
+             dur="6s"
+             repeatCount="indefinite"/>
+
+  </rect>
+
+  <!-- Subtle secondary line -->
+
+  <rect x="150" y="19"
+        width="900" height="1"
+        rx="0.5"
+        fill="url(#softBlend)"
+        opacity="0.25"/>
+
+</svg>
