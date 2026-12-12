@@ -1,0 +1,197 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="410"
+     viewBox="0 0 1200 410">
+
+  <title>JVM-Aware Adaptive Multi-Agent AI Debate Engine</title>
+
+  <defs>
+
+    <linearGradient id="background">
+      <stop offset="0%" stop-color="#F9E8D5"/>
+      <stop offset="50%" stop-color="#FCFCFA"/>
+      <stop offset="100%" stop-color="#DCEEE1"/>
+    </linearGradient>
+
+    <linearGradient id="progress">
+      <stop offset="0%" stop-color="#E7B17E"/>
+      <stop offset="100%" stop-color="#91BDA0"/>
+    </linearGradient>
+
+    <linearGradient id="shine">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="boundary">
+      <rect width="1200" height="410" rx="14"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#boundary)">
+
+    <rect width="1200" height="410"
+          fill="url(#background)"/>
+
+    <!-- Slow moving gradient light -->
+
+    <rect x="-400" y="0"
+          width="400" height="410"
+          fill="url(#shine)">
+
+      <animate attributeName="x"
+               from="-400" to="1600"
+               dur="16s"
+               repeatCount="indefinite"/>
+
+    </rect>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+
+      <!-- Project category -->
+
+      <text x="40" y="45"
+            font-size="14"
+            letter-spacing="4"
+            fill="#61796A">
+        01 / AI INFRASTRUCTURE
+      </text>
+
+      <!-- Project title -->
+
+      <text x="40" y="94"
+            font-size="32"
+            font-weight="600"
+            fill="#263E35">
+        JVM-Aware Adaptive Multi-Agent
+      </text>
+
+      <text x="40" y="132"
+            font-size="32"
+            font-weight="600"
+            fill="#263E35">
+        AI Debate Engine
+      </text>
+
+      <!-- Description -->
+
+      <text x="40" y="169"
+            font-size="17"
+            fill="#65736E">
+        Runtime-aware AI orchestration, adaptive execution and performance engineering.
+      </text>
+
+      <line x1="40" y1="191"
+            x2="1160" y2="191"
+            stroke="#D5DFD4"/>
+
+      <!-- Metric 1 -->
+
+      <text x="40" y="242"
+            font-size="38"
+            font-weight="600"
+            fill="#426355">63.07%</text>
+
+      <text x="40" y="269"
+            font-size="16"
+            fill="#65736E">Latency reduction</text>
+
+      <rect x="40" y="284"
+            width="280" height="7"
+            rx="3.5" fill="#E1E7DF"/>
+
+      <rect x="40" y="284"
+            width="176.596" height="7"
+            rx="3.5" fill="url(#progress)">
+
+        <animate attributeName="width"
+                 from="0" to="176.596"
+                 dur="2s" fill="freeze"/>
+
+      </rect>
+
+      <!-- Metric 2 -->
+
+      <text x="430" y="242"
+            font-size="38"
+            font-weight="600"
+            fill="#426355">60%</text>
+
+      <text x="430" y="269"
+            font-size="16"
+            fill="#65736E">Operation reduction</text>
+
+      <rect x="430" y="284"
+            width="280" height="7"
+            rx="3.5" fill="#E1E7DF"/>
+
+      <rect x="430" y="284"
+            width="168" height="7"
+            rx="3.5" fill="url(#progress)">
+
+        <animate attributeName="width"
+                 from="0" to="168"
+                 dur="2s" fill="freeze"/>
+
+      </rect>
+
+      <!-- Metric 3 -->
+
+      <text x="820" y="242"
+            font-size="38"
+            font-weight="600"
+            fill="#426355">180</text>
+
+      <text x="820" y="269"
+            font-size="16"
+            fill="#65736E">Measured executions</text>
+
+      <!-- Technology labels -->
+
+      <g font-size="15"
+         text-anchor="middle"
+         fill="#426355">
+
+        <rect x="40" y="320" width="110" height="34"
+              rx="6" fill="#FFFFFF" fill-opacity="0.7"/>
+        <text x="95" y="342">Java 25</text>
+
+        <rect x="162" y="320" width="80" height="34"
+              rx="6" fill="#FFFFFF" fill-opacity="0.7"/>
+        <text x="202" y="342">JFR</text>
+
+        <rect x="254" y="320" width="80" height="34"
+              rx="6" fill="#FFFFFF" fill-opacity="0.7"/>
+        <text x="294" y="342">JMX</text>
+
+        <rect x="346" y="320" width="100" height="34"
+              rx="6" fill="#FFFFFF" fill-opacity="0.7"/>
+        <text x="396" y="342">Maven</text>
+
+        <rect x="458" y="320" width="155" height="34"
+              rx="6" fill="#FFFFFF" fill-opacity="0.7"/>
+        <text x="535.5" y="342">Virtual Threads</text>
+
+      </g>
+
+      <!-- Benchmark disclosure -->
+
+      <text x="40" y="385"
+            font-size="14"
+            fill="#68796E">
+        Controlled simulation benchmark · Compared with fixed-round execution
+      </text>
+
+    </g>
+
+  </g>
+
+  <rect x="0.5" y="0.5"
+        width="1199" height="409"
+        rx="14"
+        fill="none"
+        stroke="#DCE5DB"/>
+
+</svg>
