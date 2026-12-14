@@ -71,22 +71,68 @@ My interests lie at the intersection of artificial intelligence, modern Java, cl
 
 <br/>
 
-<a href="https://github.com/Sriharsha216/jvm-debate-engine">
+<a href="https://github.com/Sriharsha216/jvm-debate-engine-v2">
   <img src="./assets/project-jvm.svg" width="100%" alt="JVM-Aware Adaptive Multi-Agent AI Debate Engine"/>
 </a>
 
-An experimental Java-based architecture exploring adaptive multi-agent execution through JVM runtime telemetry.
+### JVM Debate Engine V2.0 — Real Inference Edition
 
-**Key highlights**
+<p>
+  <img src="https://img.shields.io/badge/Version-2.0.0-527762?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Java-25-D9A575?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Inference-Real_API-83AE91?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Flight_Recorder-Enabled-527762?style=flat-square"/>
+  <img src="https://img.shields.io/badge/License-MIT-D9A575?style=flat-square"/>
+</p>
 
-- Runtime-aware orchestration using JMX and JFR.
-- Modern Java concurrency and virtual threads.
-- Adaptive execution strategies.
-- Controlled performance benchmarking.
+A resource-aware multi-agent AI orchestration engine combining modern Java, real local language model inference, adaptive execution strategies, and JVM performance engineering.
 
-> Benchmark results are based on simulated workloads, not live AI API calls.
+V2.0 evolves the original simulation-based architecture into a working AI inference system with live runtime telemetry and Java Flight Recorder integration.
 
-[Explore Repository](https://github.com/Sriharsha216/jvm-debate-engine)
+**Key Highlights**
+
+- Real local AI inference through the Ollama HTTP API.
+- Independent multi-agent answer generation.
+- AI-generated comparative reviews and feedback.
+- Adaptive token budgeting and dynamic context allocation.
+- EWMA-based predictive inference scheduling.
+- Deadline-aware execution and adaptive stopping decisions.
+- Live JVM CPU, heap memory, and garbage collection monitoring.
+- Java Flight Recorder integration with actual runtime event analysis.
+- Downloadable JFR recordings for detailed performance profiling.
+- Interactive web dashboard powered by a Java REST API.
+
+**Project Evolution**
+
+| Feature | V1.0 | V2.0 |
+| :--- | :--- | :--- |
+| AI Workload | Simulation | Real LLM Inference |
+| Agent Responses | Simulated | Dynamically Generated |
+| Comparative Review | Simulated | AI-Generated |
+| Resource Management | Simulated Workload | Real AI Workload |
+| JVM Monitoring | Runtime Telemetry | Live Interactive Analytics |
+| Flight Recording | Simulated Workload Profiling | Real AI Orchestration Profiling |
+| Execution Control | Initial Architecture | Predictive and Deadline-Aware |
+| Interface | Initial Dashboard | Interactive AI Workspace |
+
+**Technology Stack**
+
+Java 25 · Ollama · Llama 3.2 · Maven · Gson · JFR · JMX · REST API · JavaScript
+
+**Domain:** AI Infrastructure · JVM Engineering · Systems Engineering
+
+**Status:** Working Experimental Prototype — V2.0.0
+
+> Live AI responses and JVM profiling measurements are generated during actual execution, without simulated responses in the live pipeline. Answer accuracy is not guaranteed, and final V2.0 comparative benchmarking remains future work.
+
+<p>
+  <a href="https://github.com/Sriharsha216/jvm-debate-engine-v2">
+    <img src="https://img.shields.io/badge/Explore-V2.0_Repository-527762?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Sriharsha216/jvm-debate-engine">
+    <img src="https://img.shields.io/badge/Explore-Previous_Version-D9A575?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 <br/>
 
@@ -160,13 +206,9 @@ A voice-based civic technology prototype exploring accessible public service int
 
 <br/>
 
-
-
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<!-- CONTRIBUTION ANIMATION -->
-
-
+<!-- CONNECT -->
 
 ## Connect With Me
 
