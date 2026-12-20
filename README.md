@@ -1,54 +1,64 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F4C89B,50:FFFDF5,100:9BC5AC&height=240&section=header&text=Sri%20Harsha%20Nunna&fontSize=42&fontColor=28483D&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%26%20Engineering&descAlignY=58&descSize=17"/>
+## Sri Harsha Nunna
 
-AI Infrastructure · Java · Cloud Engineering
+Computer Science & Engineering · NIT Rourkela
 
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F4C89B,50:FFFDF5,100:9BC5AC&height=48&text=01%20%20%7C%20%20About%20Me&fontSize=20&fontColor=28483D"/>
-
-I am a Computer Science and Engineering undergraduate at **NIT Rourkela**, interested in artificial intelligence, modern Java, cloud computing and software systems.
-
-I enjoy exploring new technologies and understanding how systems work through practical implementation.
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F4C89B,50:FFFDF5,100:9BC5AC&height=48&text=02%20%20%7C%20%20Featured%20Project&fontSize=20&fontColor=28483D"/>
-
-### JVM Debate Engine V3.0
-
-A resource-aware multi-agent AI orchestration system built with Java, Ollama and Java Flight Recorder.
-
-Focused on adaptive execution, runtime monitoring and efficient resource utilization.
-
-[Explore Project](https://github.com/Sriharsha216/jvm-debate-engine-v3)
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F4C89B,50:FFFDF5,100:9BC5AC&height=48&text=03%20%20%7C%20%20Technologies&fontSize=20&fontColor=28483D"/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,aws,git,github,maven,vscode&perline=6"/>
+`AI Infrastructure` · `JVM Internals` · `Systems Engineering`
 
 </div>
 
-<br/>
+---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F4C89B,50:FFFDF5,100:9BC5AC&height=48&text=04%20%20%7C%20%20Future%20Development&fontSize=20&fontColor=28483D"/>
+> **01 — About Me**
 
-- AI infrastructure and intelligent systems
-- JVM internals and performance engineering
-- Distributed systems and cloud computing
-- Resource-efficient software architectures
+I am a Computer Science and Engineering undergraduate at NIT Rourkela, interested in artificial intelligence, software systems and modern Java.
 
-<br/>
+Currently exploring how intelligent systems can be built with efficient resource utilization and reliable runtime performance.
+
+> **02 — Featured Project**
+
+### [JVM Debate Engine V3.0](https://github.com/Sriharsha216/jvm-debate-engine-v3)
+
+A resource-aware multi-agent AI orchestration system designed to adapt execution based on runtime conditions.
+
+- Adaptive multi-agent orchestration
+- Local AI inference using Ollama
+- JVM monitoring and Java Flight Recorder
+- Resource-aware execution and performance evaluation
+
+`Java 25` `Ollama` `JFR` `Maven`
+
+> **03 — Technical Stack**
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Java, Python, C, JavaScript |
+| Systems | JVM, JMX, JFR |
+| AI | Ollama, LLMs, Multi-agent Systems |
+| Web | HTML, CSS, JavaScript |
+| Tools | Git, GitHub, Maven, VS Code |
+| Cloud | AWS |
+
+> **04 — Language Distribution**
 
 <div align="center">
 
-**Explore · Engineer · Innovate**
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriharsha216&layout=compact&hide_border=true&title_color=555555&text_color=777777&bg_color=00000000&hide_title=true" alt="Language distribution"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F4C89B,50:FFFDF5,100:9BC5AC&height=100&section=footer"/>
+</div>
+
+> **05 — Future Development**
+
+- Intelligent and resource-efficient AI systems
+- JVM performance and runtime optimization
+- Distributed systems and cloud infrastructure
+- Reliable and scalable software architectures
+
+---
+
+<div align="center">
+
+<sub>Learning through exploration and implementation.</sub>
 
 </div>
