@@ -1,32 +1,23 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
   <defs>
-    <linearGradient id="bg" x2="1" y2="1">
-      <stop offset="0%" stop-color="#080808"/>
-      <stop offset="100%" stop-color="#252525"/>
+    <linearGradient id="bg">
+      <stop stop-color="#080d14"/>
+      <stop offset="1" stop-color="#142334"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#263747" stroke-width="0.5"/>
     </pattern>
   </defs>
-
-  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
-
-  <g fill="none" stroke-width="1.2">
-    <path d="M0 260 Q300 160 600 270 T1200 230" stroke="#FF9933" opacity=".8"/>
-    <path d="M0 275 Q300 175 600 285 T1200 245" stroke="#ffffff" opacity=".3"/>
-    <path d="M0 290 Q300 190 600 300 T1200 260" stroke="#39875a" opacity=".8"/>
+  <rect width="1000" height="250" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="250" rx="14" fill="url(#grid)"/>
+  <g font-family="monospace">
+    <circle cx="35" cy="30" r="5" fill="#3ddc97"/>
+    <text x="50" y="35" fill="#3ddc97" font-size="12">DEVELOPER WORKSPACE</text>
+    <text x="965" y="35" text-anchor="end" fill="#8496aa" font-size="12">SYSTEM ONLINE</text>
+    <text x="500" y="110" text-anchor="middle" fill="#f1f5f9" font-size="42" font-weight="bold">SRI HARSHA NUNNA</text>
+    <text x="500" y="147" text-anchor="middle" fill="#38bdf8" font-size="17">AI INFRASTRUCTURE / SYSTEMS ENGINEERING</text>
+    <path d="M320 170H680" stroke="#38bdf8" opacity=".5"/>
+    <text x="500" y="200" text-anchor="middle" fill="#a6b5c6" font-size="14">JAVA | JVM | DISTRIBUTED SYSTEMS | CLOUD</text>
+    <text x="500" y="227" text-anchor="middle" fill="#64748b" font-size="11">RESEARCH. ENGINEER. BUILD.</text>
   </g>
-
-  <g font-family="Arial, sans-serif" text-anchor="middle">
-    <text x="600" y="65" fill="#aaaaaa" font-size="13" letter-spacing="5">ENGINEERING PORTFOLIO / 2026</text>
-    <text x="600" y="143" fill="#ffffff" font-size="56" font-weight="700" letter-spacing="2">SRI HARSHA NUNNA</text>
-    <text x="600" y="182" fill="#cccccc" font-size="18">Computer Science &amp; Engineering | NIT Rourkela</text>
-    <text x="600" y="218" fill="#999999" font-size="15" letter-spacing="2">AI INFRASTRUCTURE / JVM / DISTRIBUTED SYSTEMS</text>
-    <text x="600" y="317" fill="#bbbbbb" font-size="11" letter-spacing="5">EXPLORE. ENGINEER. INNOVATE.</text>
-  </g>
-
-  <rect x="1080" y="30" width="25" height="4" fill="#FF9933"/>
-  <rect x="1105" y="30" width="25" height="4" fill="#ffffff"/>
-  <rect x="1130" y="30" width="25" height="4" fill="#39875a"/>
 </svg>
